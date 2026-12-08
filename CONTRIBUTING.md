@@ -14,4 +14,4 @@ State whether checks use simulated data, real Picard components, live requests o
 
 ## Release
 
-Follow [PUBLISHING.md](PUBLISHING.md). Update the manifest, visible version and documentation together. Keep published tags immutable; create a new version for changes. The project uses the [MIT License](LICENSE); imported Picard components retain their own license.
+Update the manifest, visible version and documentation together. Keep published tags immutable; create a new version for changes. The project uses the [MIT License](LICENSE); imported Picard components retain their own license.

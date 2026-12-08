@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.3
+
+- Show the author as NunzioLangiulli, the GitHub account name, in the manifest, license, README and options page.
+- Add homepage and issue-tracker links to the manifest; remove the completed manual publication guide.
+- Name formatting behavior is unchanged from 0.2.2.
+
 ## 0.2.2
 
 - Default translated track-title discovery to English (`eng`) for new installations and restored defaults. Existing saved language choices are retained.

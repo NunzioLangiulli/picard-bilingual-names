@@ -2,7 +2,7 @@
 
 Format artist names, album titles and translated track titles in two languages, with independent separators and language order for each field.
 
-**Version:** 0.2.2 · **Author:** Borunzio · **License:** MIT
+**Version:** 0.2.3 · **Author:** NunzioLangiulli · **License:** MIT
 
 Targets **Picard 3.0.2**. Automated tests use actual Picard components with simulated albums and network callbacks. Verify the result in your installed Picard before saving your library.
 
@@ -18,11 +18,11 @@ No machine translation is performed. Missing translations preserve the original 
 
 ## Installation
 
-From GitHub, open **Options → Plugins → Install Plugin**, choose repository URL installation and enter `https://github.com/NunzioLangiulli/picard-bilingual-names`. Select **v0.2.2**, enable the plugin and restart Picard. This URL becomes available after the repository and tag are published. Installing from `main` may show the branch name as the installed version.
+From GitHub, open **Options → Plugins → Install Plugin**, choose repository URL installation and enter `https://github.com/NunzioLangiulli/picard-bilingual-names`. Select **v0.2.3**, enable the plugin and restart Picard. Installing from `main` may show the branch name as the installed version.
 
 ### Local installation
 
-In **Options → Plugins → Install Plugin → Local repository**, select this repository folder and the **v0.2.2** tag. Keep the `.git` directory. Enable the plugin and restart Picard. A GitHub Download ZIP is not a local Git repository.
+In **Options → Plugins → Install Plugin → Local repository**, select this repository folder and the **v0.2.3** tag. Keep the `.git` directory. Enable the plugin and restart Picard. A GitHub Download ZIP is not a local Git repository.
 
 Open **Options → Plugins → Bilingual Names**. Automatic processing and artist, album and track-title formatting start enabled. All three separators default to a simple space. Track-title search defaults to English (`eng`). Refresh albums that were loaded before enabling the plugin.
 
@@ -143,6 +143,6 @@ The combined test requires the sibling `picard-earliest-compatible-release` repo
 
 Include Picard/plugin versions, an example MusicBrainz link, expected/output tags and the relevant **Ctrl+G** log excerpt. Remove private paths. Do not upload audio files.
 
-[MIT License](LICENSE) · [Changelog](CHANGELOG.md). Independent community plugin by Borunzio.
+[MIT License](LICENSE) · [Changelog](CHANGELOG.md). Independent community plugin by NunzioLangiulli.
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for reports and development, and [PUBLISHING.md](PUBLISHING.md) for the manual GitHub publication steps.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for reports and development.
