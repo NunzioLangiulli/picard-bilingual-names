@@ -24,7 +24,7 @@ class Settings(OptionsPage):
     def __init__(self, parent=None):
         super().__init__(parent=parent)
         layout = QVBoxLayout(self)
-        layout.addWidget(QLabel('Bilingual Names 0.2.3 | Author: NunzioLangiulli'))
+        layout.addWidget(QLabel('Bilingual Names 0.2.4 | Author: Nunzio Langiulli'))
         self.controls = {}
         self.combos = {}
         self.previews = {}
